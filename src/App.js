@@ -177,8 +177,9 @@ function App() {
 
   return (
     <div className="App">
-      <Header 
-        language={language} 
+      <Header
+        language={language}
+        problemTitle={language === 'zh' ? '合并区间' : 'Merge Intervals'}
         setLanguage={setLanguage}
         speechEnabled={speechEnabled}
         onSpeechToggle={handleSpeechToggle}
@@ -207,29 +208,6 @@ function App() {
       )}
       
       <main className="main-content">
-        <h1 className="title">
-          <a 
-            href="https://leetcode.cn/problems/merge-intervals/description/" 
-            target="_blank" 
-            rel="noopener noreferrer"
-            className="title-link"
-          >
-            <span className="problem-number">#56</span>
-            {language === 'zh' ? '合并区间' : 'Merge Intervals'}
-          </a>
-          <div className="title-badges">
-            <span className="difficulty-badge medium">
-              {language === 'zh' ? '中等' : 'Medium'}
-            </span>
-            <span className="topic-tag">
-              {language === 'zh' ? '数组' : 'Array'}
-            </span>
-            <span className="topic-tag">
-              {language === 'zh' ? '排序' : 'Sorting'}
-            </span>
-          </div>
-        </h1>
-
         <div className="control-panel">
           <div className="input-section">
             <input

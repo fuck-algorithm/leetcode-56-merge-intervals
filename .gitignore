@@ -52,6 +52,9 @@ Desktop.ini
 # Optional npm cache directory
 .npm
 
+# Machine-local LAN URLs
+/server-url.txt
+
 # Optional eslint cache
 .eslintcache
 

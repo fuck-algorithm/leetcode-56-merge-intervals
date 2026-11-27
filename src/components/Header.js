@@ -1,7 +1,7 @@
 import React from 'react';
 import './Header.css';
 
-function Header({ language, setLanguage, speechEnabled, onSpeechToggle, speechSupported, onVideoClick }) {
+function Header({ language, problemTitle, setLanguage, speechEnabled, onSpeechToggle, speechSupported, onVideoClick }) {
   return (
     <header className="header">
       <div className="header-left">
@@ -19,6 +19,10 @@ function Header({ language, setLanguage, speechEnabled, onSpeechToggle, speechSu
         </a>
       </div>
       
+      <a className="header-problem-title" href="https://leetcode.cn/problems/merge-intervals/description/" target="_blank" rel="noopener noreferrer">
+        <span className="problem-number">#56</span>{problemTitle}
+      </a>
+
       <div className="header-right">
         {speechSupported && (
           <button 
